@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phosphor</title>
+<meta name="claude:search" content="Phosphor is a vector-style tower defense game to play in the browser with mouse, touch or keyboard. Build laser, rocket, lightning and prism towers beside a winding lane, match their colours to the coming shapes, and survive 40 waves on six maps. Thin glowing neon lines on black, like an old vector monitor.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04080a">
+<!-- Oxanium is copyright 2019 The Oxanium Project Authors, SIL Open Font License 1.1: https://openfontlicense.org -->
+<style>
+@font-face { font-family: Oxanium; font-weight: 200 800; src: url(data:font/woff2;base64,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) format("woff2"); }
+html, body { height: 100%; margin: 0; background: #04080a; color: #eafff4; color-scheme: dark; overflow: hidden; }
+#game { display: block; width: 100%; height: 100%; outline: none; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" role="application" aria-label="Phosphor, a tower defense game. Keys: 1 to 9 and 0 pick a tower, Space sends a wave, Escape goes back or pauses.">This game needs a browser that can draw on a canvas.</canvas>
+<script>
+// The rules of Phosphor.
+const CELL = 32, COLS = 21, ROWS = 11, LAST_WAVE = 40, START_LIVES = 20, MAX_LEVEL = 10;
+const fr = Math.fround; // 32-bit rounding, which the recorded games in test/games were played with
+
+const kind = (label, hue, cost, range, damage, rate, about, targets = 1, splash = 0) =>
+  ({ label, hue, cost, range, damage, rate, about, targets, splash, booster: hue === 'Y' });
+const KINDS = {
+  NEEDLE: kind('Needle', 'G', 40, 92, 10, 2.5, 'Fast, cheap laser'),
+  ROCKET: kind('Rocket', 'R', 60, 108, 26, 1.1, 'Small splash on impact', 1, 28),
+  COIL: kind('Coil', 'B', 80, 84, 14, 2, 'Slows whatever it hits'),
+  SPLITTER: kind('Splitter', 'V', 100, 92, 12, 2, 'One ray splits into three', 3),
+  TWIN: kind('Twin beam', 'G', 160, 98, 28, 2.2, 'Two lasers, two targets', 2),
+  MORTAR: kind('Mortar', 'R', 220, 150, 78, .65, 'Long range, wide splash', 1, 46),
+  CHAIN: kind('Chain', 'B', 260, 98, 58, 1.1, 'Jumps between 4 targets', 4),
+  ROTOR: kind('Rotor', 'V', 300, 66, 85, 1, 'Cuts all around itself'),
+  LANCE: kind('Lance', 'G', 640, 128, 520, 1, 'Heats up the longer it holds'),
+  SWARM: kind('Swarm', 'R', 700, 122, 66, .9, 'Six seekers at a time', 6, 24),
+  STASIS: kind('Stasis', 'B', 720, 90, 230, .4, 'Freezes everything in range'),
+  WELL: kind('Gravity well', 'V', 800, 100, 270, .4, 'Drags enemies backwards'),
+  AMP: kind('Amplifier', 'Y', 0, 0, 0, 0, '+25% damage to the 8 towers around it'),
+  SCOPE: kind('Extender', 'Y', 0, 0, 0, 0, '+15% range to the 8 towers around it'),
+};
+for (const id in KINDS) KINDS[id].id = id;
+const SHOP = Object.values(KINDS).filter(k => !k.booster);
+const AIMS = { LEAD: 'Lead', NEAR: 'Near', WEAK: 'Weak', TANK: 'Tank' };
+
+/** The lane: a polyline through board space, where one cell is CELL units. */
+class Track {
+  constructor(points) {
+    this.p = points.map(([x, y]) => [(x + .5) * CELL, (y + .5) * CELL]);
+    this.cum = [0];
+    for (let i = 1; i < this.p.length; i++) this.cum.push(this.cum[i - 1] + Math.hypot(this.p[i][0] - this.p[i - 1][0], this.p[i][1] - this.p[i - 1][1]));
+    this.length = this.cum[this.cum.length - 1];
+  }
+  /** x, y and heading (radians) at distance d. */
+  at(d) {
+    let i = 1;
+    while (i < this.cum.length - 1 && d > this.cum[i]) i++;
+    const [ax, ay] = this.p[i - 1], [bx, by] = this.p[i], t = (d - this.cum[i - 1]) / (this.cum[i] - this.cum[i - 1]);
+    return [ax + (bx - ax) * t, ay + (by - ay) * t, Math.atan2(by - ay, bx - ax)];
+  }
+  distanceTo(x, y) {
+    let best = Infinity;
+    for (let i = 1; i < this.p.length; i++) {
+      const [ax, ay] = this.p[i - 1], dx = this.p[i][0] - ax, dy = this.p[i][1] - ay;
+      const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
+      best = Math.min(best, Math.hypot(x - ax - t * dx, y - ay - t * dy));
+    }
+    return best;
+  }
+}
+
+const level = (id, label, difficulty, color, hp, starsNeeded, core, points) => {
+  const track = new Track(points);
+  const open = Array.from({ length: COLS }, (_, x) => Array.from({ length: ROWS }, (_, y) => track.distanceTo((x + .5) * CELL, (y + .5) * CELL) >= CELL * .95));
+  return { id, label, difficulty, color, hp, starsNeeded, core, track, open };
+};
+const LEVELS = [
+  level('SWITCHBACK', 'Switchback', 'Easy', '#38c79f', .7, 0, false, [[-1, 2], [5, 2], [5, 8], [9, 8], [9, 1], [14, 1], [14, 9], [18, 9], [18, 4], [21, 4]]),
+  level('SPIRAL', 'Spiral', 'Medium', '#e0689d', 1.05, 0, true, [[-1, 1], [18, 1], [18, 9], [3, 9], [3, 4], [14, 4], [14, 7], [7, 7]]),
+  level('ZIGZAG', 'Zigzag', 'Easy', '#52c4ff', .52, 0, false, [[-1, 1], [4, 9], [8, 1], [12, 9], [16, 1], [21, 9]]),
+  level('CROSSING', 'Crossing', 'Hard', '#ff8a5c', 1.25, 0, false, [[-1, 5], [14, 5], [14, 1], [7, 1], [7, 9], [21, 9]]),
+  level('DIAMOND', 'Diamond', 'Medium', '#d08bff', .62, 0, false, [[8.8, -1], [8.8, 1], [3, 5], [10, 9], [17, 5], [11.2, 1], [11.2, -1]]),
+  level('LONG_HAUL', 'Long haul', 'Hard', '#ffd84d', .9, 12, false, [[-1, 1], [19, 1], [19, 4], [1, 4], [1, 7], [19, 7], [19, 10], [-1, 10]]),
+];
+
+const foeKind = (label, hp, speed, count, gap, radius) => ({ label, hp, speed, count, gap, radius });
+const FOES = {
+  NORMAL: foeKind('Steady', 1, 44, 14, .75, 9.6), FAST: foeKind('Fast', .7, 78, 14, .5, 8.8), MIXED: foeKind('Mixed', 1.05, 46, 16, .7, 9.6),
+  TANK: foeKind('Heavy', 2.7, 31, 7, 1.5, 12), SWARM: foeKind('Swarm', .42, 54, 32, .3, 7.2), BOSS: foeKind('Boss', 15, 27, 1, 1, 27),
+};
+for (const id in FOES) FOES[id].id = id;
+const HUES = ['G', 'R', 'B', 'V'];
+
+const Waves = {
+  of(lvl, n) {
+    const foe = FOES[['BOSS', 'NORMAL', 'FAST', 'MIXED', n % 10 === 4 ? 'TANK' : 'SWARM'][n % 5]];
+    const a = (n * 3 + Math.floor(n / 4) + LEVELS.indexOf(lvl)) % 4;
+    const hues = foe === FOES.MIXED ? [HUES[a], HUES[(a + 1 + n % 3) % 4]] : [HUES[a]];
+    return { number: n, foe, hues, count: foe.count + (foe === FOES.BOSS ? 0 : Math.floor(n / 10)) };
+  },
+  baseHp: (lvl, n) => lvl.hp * 34 * 1.125 ** (n - 1) * (1 + n * .07),
+  reward: (foe, n) => foe === FOES.BOSS ? 40 + n * 6 : Math.trunc(Math.max(1, fr(fr(fr(3.2) + fr(n * fr(.62))) * 14) / foe.count)),
+  earlyBonus: n => Math.trunc(n * (1.107 + .0496 * n)),
+};
+
+const enemy = (foe, hue, maxHp, reward) => ({ foe, hue, maxHp, reward, hp: maxHp, d: 0, x: 0, y: 0, heading: 0, slowT: 0, slow: 0, freezeT: 0, freezeRest: 0, pullRest: 0, gone: false, boss: foe === FOES.BOSS, radius: foe.radius });
+
+class Tower {
+  constructor(k, cx, cy) {
+    Object.assign(this, { kind: k, cx, cy, x: (cx + .5) * CELL, y: (cy + .5) * CELL, level: 1, spent: 0, fresh: true, aim: 'LEAD', dmgMul: 1, rangeMul: 1, wait: 0, heat: 0, angle: -.8, hits: [], shotT: 0 });
+  }
+  damageAt(l) { return this.kind.damage * 1.26 ** (l - 1) * this.dmgMul; }
+  rangeAt(l) { return this.kind.range * (1 + .02 * (l - 1)) * this.rangeMul; }
+  heatTimeAt(l) { return 2.4 - .2 * Math.min(l, 9); }
+  get damage() { return this.damageAt(this.level); }
+  get range() { return this.rangeAt(this.level); }
+  get upgradeCost() { return Math.trunc(fr(this.kind.cost * fr(fr(.45) + fr(fr(.1) * this.level)))); }
+  /** A tower that hasn't fired yet sells for its full price. */
+  get sellValue() { return this.fresh ? this.spent : Math.trunc(this.spent * .75); }
+}
+
+class Game {
+  constructor(lvl) {
+    Object.assign(this, { level: lvl, wave: 0, cash: 200, lives: START_LIVES, interest: 3, cores: 0, time: 0, result: 'PLAYING', towers: [], enemies: [], shells: [], spawns: [], events: [] });
+  }
+  get fighting() { return this.enemies.length > 0 || this.spawns.length > 0; }
+  get boss() { return this.enemies.find(e => e.boss); }
+  get stars() { return this.result !== 'WON' ? 0 : this.lives >= 18 ? 3 : this.lives >= 10 ? 2 : 1; }
+  emit(type, x, y, hue, value = 0) { this.events.push({ type, x, y, hue, value }); }
+
+  // ---- player actions
+  towerAt(cx, cy) { return this.towers.find(t => t.cx === cx && t.cy === cy); }
+  canPlace(cx, cy) { return cx >= 0 && cy >= 0 && cx < COLS && cy < ROWS && this.level.open[cx][cy] && !this.towerAt(cx, cy); }
+  canAfford(k) { return k.booster ? this.cores >= 1 : this.cash >= k.cost; }
+  place(k, cx, cy) {
+    if (this.result !== 'PLAYING' || !this.canPlace(cx, cy) || !this.canAfford(k)) return null;
+    if (k.booster) this.cores--; else this.cash -= k.cost;
+    const t = new Tower(k, cx, cy);
+    t.spent = k.cost;
+    this.towers.push(t);
+    this.boost();
+    return t;
+  }
+  upgrade(t) {
+    const c = t.upgradeCost;
+    if (t.kind.booster || t.level >= MAX_LEVEL || this.cash < c) return false;
+    this.cash -= c; t.spent += c; t.level++;
+    return true;
+  }
+  sell(t) {
+    const i = this.towers.indexOf(t);
+    if (i < 0) return;
+    this.towers.splice(i, 1);
+    if (t.kind.booster) this.cores++; else this.cash += t.sellValue;
+    this.boost();
+  }
+  buyInterest() { if (this.cores < 1) return false; this.cores--; this.interest++; return true; }
+  sendWave() {
+    if (this.result !== 'PLAYING' || this.wave >= LAST_WAVE) return false;
+    if (this.wave > 0) {
+      if (this.fighting) this.cash += Waves.earlyBonus(this.wave + 1);
+      const gain = Math.floor(this.cash * this.interest / 100);
+      this.cash += gain;
+      if (gain > 0) this.emit('INTEREST', 0, 0, 'Y', gain);
+    }
+    const n = ++this.wave, w = Waves.of(this.level, n), base = Waves.baseHp(this.level, n);
+    for (let i = 0; i < w.count; i++) this.spawns.push({ at: this.time + i * w.foe.gap, enemy: enemy(w.foe, w.hues[i % w.hues.length], base * w.foe.hp, Waves.reward(w.foe, n)) });
+    if (w.foe === FOES.BOSS) for (let i = 0; i < 4 + Math.floor(n / 10); i++) // escorts
+      this.spawns.push({ at: this.time + 2.5 + i * 1.2, enemy: enemy(FOES.NORMAL, HUES[(HUES.indexOf(w.hues[0]) + 1 + i % 3) % 4], base * .8, Waves.reward(FOES.NORMAL, n)) });
+    return true;
+  }
+  boost() {
+    for (const t of this.towers) {
+      t.dmgMul = t.rangeMul = 1;
+      for (const b of this.towers) if (b !== t && Math.abs(b.cx - t.cx) <= 1 && Math.abs(b.cy - t.cy) <= 1) {
+        if (b.kind === KINDS.AMP) t.dmgMul += .25;
+        if (b.kind === KINDS.SCOPE) t.rangeMul += .15;
+      }
+    }
+  }
+
+  // ---- simulation, always called with a small fixed step
+  step(dt) {
+    if (this.result !== 'PLAYING') return;
+    this.time += dt;
+    for (let i = 0; i < this.spawns.length;) {
+      if (this.spawns[i].at <= this.time) { const e = this.spawns.splice(i, 1)[0].enemy; this.enemies.push(e); this.put(e); } else i++;
+    }
+    for (const e of this.enemies) this.move(e, dt);
+    for (const t of this.towers) if (!t.kind.booster) this.act(t, dt);
+    this.shells = this.shells.filter(s => !this.fly(s, dt));
+    if (this.enemies.some(e => e.gone)) this.enemies = this.enemies.filter(e => !e.gone);
+    if (this.lives <= 0) { this.lives = 0; this.result = 'LOST'; } else if (this.wave >= LAST_WAVE && !this.fighting) this.result = 'WON';
+  }
+  put(e) { [e.x, e.y, e.heading] = this.level.track.at(e.d); }
+  move(e, dt) {
+    let v = e.foe.speed;
+    if (e.slowT > 0) { e.slowT -= dt; v *= 1 - e.slow; }
+    if (e.freezeRest > 0) e.freezeRest -= dt;
+    if (e.pullRest > 0) e.pullRest -= dt;
+    if (e.freezeT > 0) { e.freezeT -= dt; v *= e.boss ? .5 : 0; }
+    e.d += v * dt;
+    this.put(e);
+    if (e.d >= this.level.track.length) { e.gone = true; this.lives -= e.boss ? 5 : 1; this.emit('LEAK', e.x, e.y, e.hue); }
+  }
+  hurt(e, amount, hue) {
+    if (e.gone) return;
+    e.hp -= hue === e.hue ? amount * 2 : amount;
+    if (e.hp > 0) return;
+    e.gone = true;
+    this.cash += e.reward;
+    this.emit(e.boss ? 'BOSS_DOWN' : 'KILL', e.x, e.y, e.hue, e.reward);
+    if (e.boss) this.cores++;
+  }
+  reach(t, e) { return !e.gone && Math.hypot(e.x - t.x, e.y - t.y) <= t.range + (e.boss ? 18 : 4); }
+  /** Enemies in range, best target first. */
+  look(t) {
+    const near = e => Math.hypot(e.x - t.x, e.y - t.y);
+    const order = { LEAD: (a, b) => b.d - a.d, NEAR: (a, b) => near(a) - near(b), WEAK: (a, b) => a.hp - b.hp, TANK: (a, b) => b.hp - a.hp }[t.aim];
+    return this.enemies.filter(e => this.reach(t, e)).sort(order);
+  }
+  act(t, dt) {
+    const k = t.kind;
+    if (t.shotT > 0) t.shotT -= dt;
+    if (k === KINDS.LANCE) return this.lance(t, dt);
+    if (k === KINDS.ROTOR) {
+      const pool = this.look(t);
+      if (pool.length) { t.fresh = false; t.shotT = .1; t.angle += dt * 9; } else t.angle += dt;
+      for (const e of pool) this.hurt(e, t.damage * dt, k.hue);
+      return;
+    }
+    t.wait -= dt;
+    if (t.wait > 0) return;
+    const pool = this.look(t), lead = pool[0];
+    if (!lead) { t.wait = 0; return; }
+    t.wait += 1 / k.rate;
+    t.fresh = false;
+    t.hits = [];
+    const dmg = t.damage, face = e => { t.angle = Math.atan2(e.y - t.y, e.x - t.x); };
+    switch (k) {
+      case KINDS.CHAIN: {
+        face(lead);
+        t.hits.push(lead);
+        for (let from = lead; t.hits.length < k.targets;) {
+          let next = null, best = 80;
+          for (const e of this.enemies) if (!e.gone && !t.hits.includes(e)) { const d = Math.hypot(e.x - from.x, e.y - from.y); if (d < best) { best = d; next = e; } }
+          if (!next) break;
+          t.hits.push(from = next);
+        }
+        t.hits.forEach((e, i) => { this.hurt(e, dmg * .85 ** i, k.hue); this.emit('HIT', e.x, e.y, k.hue); });
+        t.shotT = .18;
+        this.emit('SHOT', t.x, t.y, k.hue);
+        break;
+      }
+      case KINDS.ROCKET: case KINDS.SWARM:
+        face(lead);
+        for (let i = 0; i < k.targets; i++) {
+          const e = pool[i % pool.length];
+          this.shells.push({ kind: k, x: t.x, y: t.y, sx: t.x, sy: t.y, target: e, tx: e.x, ty: e.y, damage: dmg, age: 0, flight: 0, angle: t.angle + (k === KINDS.SWARM ? (i - 2.5) * .5 : 0) });
+        }
+        this.emit('LAUNCH', t.x, t.y, k.hue);
+        break;
+      case KINDS.MORTAR: {
+        const flight = .3 + Math.hypot(lead.x - t.x, lead.y - t.y) / 340;
+        const v = lead.freezeT > 0 ? 0 : lead.foe.speed * (lead.slowT > 0 ? 1 - lead.slow : 1);
+        const [tx, ty] = this.level.track.at(Math.min(lead.d + v * flight, this.level.track.length));
+        face({ x: tx, y: ty });
+        this.shells.push({ kind: k, x: t.x, y: t.y, sx: t.x, sy: t.y, target: null, tx, ty, damage: dmg, age: 0, flight, angle: t.angle });
+        this.emit('LAUNCH', t.x, t.y, k.hue);
+        break;
+      }
+      case KINDS.STASIS:
+        for (const e of pool) { if (e.freezeRest <= 0) { e.freezeT = .9; e.freezeRest = 3; } this.hurt(e, dmg, k.hue); }
+        this.emit('FREEZE', t.x, t.y, k.hue, t.range);
+        break;
+      case KINDS.WELL:
+        for (const e of pool) { if (e.pullRest <= 0) { e.d = Math.max(0, e.d - (e.boss ? 10 : 36)); e.pullRest = 5; this.put(e); } this.hurt(e, dmg, k.hue); }
+        this.emit('PULL', t.x, t.y, k.hue, t.range);
+        break;
+      default: // needle, twin beam, splitter, coil
+        face(lead);
+        for (const e of pool.slice(0, k.targets)) {
+          t.hits.push(e);
+          if (k === KINDS.COIL) { e.slowT = 1.5; e.slow = e.boss ? .18 : .35; }
+          this.hurt(e, dmg, k.hue);
+          this.emit('HIT', e.x, e.y, k.hue);
+        }
+        t.shotT = .12;
+        this.emit('SHOT', t.x, t.y, k.hue);
+    }
+  }
+  /** Holds one target and burns hotter over time. */
+  lance(t, dt) {
+    let e = t.hits[0];
+    if (!e || !this.reach(t, e)) {
+      e = this.look(t)[0];
+      t.hits = e ? [e] : [];
+      t.heat = 0;
+      if (!e) return;
+      this.emit('SHOT', t.x, t.y, t.kind.hue);
+    }
+    t.fresh = false;
+    t.shotT = .05;
+    t.angle = Math.atan2(e.y - t.y, e.x - t.x);
+    t.heat = Math.min(1, t.heat + dt / t.heatTimeAt(t.level));
+    this.hurt(e, t.damage * (.3 + .7 * t.heat) * dt, t.kind.hue);
+  }
+  /** Moves a shell; true once it has landed. */
+  fly(s, dt) {
+    s.age += dt;
+    if (s.kind === KINDS.MORTAR) {
+      const k = Math.min(1, s.age / s.flight);
+      s.x = s.sx + (s.tx - s.sx) * k;
+      s.y = s.sy + (s.ty - s.sy) * k;
+      if (k < 1) return false;
+    } else {
+      if (!s.target.gone) { s.tx = s.target.x; s.ty = s.target.y; }
+      let turn = Math.atan2(s.ty - s.y, s.tx - s.x) - s.angle;
+      while (turn > Math.PI) turn -= 2 * Math.PI;
+      while (turn < -Math.PI) turn += 2 * Math.PI;
+      const cap = (6 + s.age * 22) * dt;
+      s.angle += Math.max(-cap, Math.min(cap, turn));
+      s.x += Math.cos(s.angle) * 210 * dt;
+      s.y += Math.sin(s.angle) * 210 * dt;
+      if (Math.hypot(s.tx - s.x, s.ty - s.y) > 7 && s.age < 3) return false;
+    }
+    const r = s.kind.splash;
+    for (const e of this.enemies) if (Math.hypot(e.x - s.x, e.y - s.y) <= r + e.radius * .5) this.hurt(e, s.damage, s.kind.hue);
+    this.emit('BLAST', s.x, s.y, s.kind.hue, r);
+    return true;
+  }
+
+  // ---- saving
+  save() {
+    const foe = e => [e.foe.id, e.hue, e.maxHp, e.reward];
+    return JSON.stringify({
+      v: 1, level: this.level.id, wave: this.wave, cash: this.cash, lives: this.lives, interest: this.interest, cores: this.cores, time: this.time,
+      towers: this.towers.map(t => [t.kind.id, t.cx, t.cy, t.level, t.spent, t.fresh, t.aim]),
+      enemies: this.enemies.filter(e => !e.gone).map(e => [...foe(e), e.hp, e.d, e.slowT, e.slow, e.freezeT, e.freezeRest, e.pullRest]),
+      spawns: this.spawns.map(s => [...foe(s.enemy), s.at]),
+    });
+  }
+  static load(text) {
+    try {
+      const s = JSON.parse(text);
+      const g = new Game(LEVELS.find(l => l.id === s.level));
+      if (s.v !== 1 || !g.level) return null;
+      for (const k of ['wave', 'cash', 'lives', 'interest', 'cores', 'time']) if (Number.isFinite(s[k])) g[k] = s[k]; else return null;
+      for (const [id, cx, cy, lvl, spent, fresh, aim] of s.towers) g.towers.push(Object.assign(new Tower(KINDS[id], cx, cy), { level: lvl, spent, fresh, aim }));
+      for (const [f, h, m, r, hp, d, slowT, slow, freezeT, freezeRest, pullRest] of s.enemies) {
+        const e = Object.assign(enemy(FOES[f], h, m, r), { hp, d, slowT, slow, freezeT, freezeRest, pullRest });
+        g.put(e);
+        g.enemies.push(e);
+      }
+      for (const [f, h, m, r, at] of s.spawns) g.spawns.push({ at, enemy: enemy(FOES[f], h, m, r) });
+      g.boost();
+      return g;
+    } catch { return null; }
+  }
+}
+
+// Drawings of towers, enemies, maps and the boss.
+// Glow is slow to draw, so everything that glows is drawn once into its own small canvas.
+const GROUND = '#04080a', INK = '#eafff4', MUTED = '#a9bfba', FAINT = '#93aaa5', OFF = '#7f9691', EDGE = '#35504b', PANEL = '#0a1112';
+const GREEN = '#5dff9b', GOLD = '#ffd84d', RED = '#ff6a55', WHITE = '#ffffff';
+const HUE = { G: GREEN, R: RED, B: '#52c4ff', V: '#d08bff', Y: GOLD };
+const TAU = Math.PI * 2, Q = Math.PI / 4;
+const fades = new Map();
+/** A colour such as #5dff9b at opacity a. */
+const alpha = (c, a) => {
+  const k = c + Math.round(Math.max(0, Math.min(1, a)) * 255);
+  if (!fades.has(k)) fades.set(k, c + Math.round(Math.max(0, Math.min(1, a)) * 255).toString(16).padStart(2, '0'));
+  return fades.get(k);
+};
+
+/** Collects outlines. Dim ones are the fainter inner detail; face is the opacity of a lit side. */
+class Pen {
+  shapes = []; dim = false;
+  add(path, filled = !this.dim, face = 0) { this.shapes.push({ path, filled, dim: this.dim, face }); return this; }
+  pts(p, filled, face) { const d = new Path2D(); p.forEach((v, i) => i ? d.lineTo(v[0], v[1]) : d.moveTo(v[0], v[1])); d.closePath(); return this.add(d, filled, face); }
+  poly(n, r, rot = 0, dx = 0) { return this.pts(ring(n, r, rot).map(p => [p[0] + dx, p[1]])); }
+  circle(x, y, r) { const d = new Path2D(); d.arc(x, y, r, 0, TAU); return this.add(d); }
+  arc(r, a, b) { const d = new Path2D(); d.arc(0, 0, r, a * TAU / 360, b * TAU / 360); return this.add(d, false); }
+  /** An SVG path, turned by some radians. */
+  d(s, filled = false, turn = 0) { const p = new Path2D(); p.addPath(new Path2D(s), new DOMMatrix().rotate(turn * 360 / TAU)); return this.add(p, filled); }
+  detail(f) { this.dim = true; f(this); this.dim = false; return this; }
+}
+const ring = (n, r, rot) => Array.from({ length: n }, (_, i) => [r * Math.cos(rot + i * TAU / n), r * Math.sin(rot + i * TAU / n)]);
+const six = f => { for (let i = 0; i < 6; i++) f(i * TAU / 6); };
+
+/** The towers, drawn facing right within a radius of about 14 units. */
+const TOWER_ART = {
+  NEEDLE: p => p.pts([[-9, -4], [-3, -6.5], [4, -3.5], [4, 3.5], [-3, 6.5], [-9, 4]]).d('M4 -1.3H15V1.3H4Z', true).circle(-2.5, 0, 2.6)
+    .detail(q => q.d('M7 -3.4V3.4M9.4 -2.7V2.7M-9 0H-5.1M-3 -6.5V-2.6M-3 6.5V2.6M4 0H15')),
+  TWIN: p => p.poly(6, 9, 0, -1.5).d('M2 -5.6H15V-3H2ZM2 5.6H15V3H2Z', true).circle(-2.5, 0, 3)
+    .detail(q => q.d('M6 -5.6V-3M9 -5.6V-3M6 5.6V3M9 5.6V3M-10 0H-5.5M.5 0H7.5M-6 -7.5L-4 -2.6M-6 7.5L-4 2.6M11 -3V3')),
+  LANCE: p => p.pts([[-12, -9.5], [7, -2.4], [7, 2.4], [-12, 9.5], [-6.5, 0]]).circle(11, 0, 3.6).circle(11, 0, 1.2)
+    .detail(q => q.d('M-6.5 0H7.4M-9.6 -5L7 -1.1M-9.6 5L7 1.1M-5 -6.8V6.8M-1 -5.3V5.3M3 -3.8V3.8')),
+  ROCKET: p => p.d('M-10 -9H4L11 -5L4 -1H-10ZM-10 1H4L11 5L4 9H-10Z', true)
+    .detail(q => q.d('M4 -9V-1M4 1V9M-7 -9V-1M-7 1V9M-7 -5H4M-7 5H4M4 -5H11M4 5H11M-10 -7H-13M-10 -3H-13M-10 3H-13M-10 7H-13')),
+  MORTAR: p => p.circle(-3, 0, 9.5).d('M-3 -3.4H11V3.4H-3Z', true).d('M11 -4.6H14.5V4.6H11Z', true).circle(-3, 0, 3.4)
+    .detail(q => { q.circle(-3, 0, 7).d('M3 -3.4V3.4M6 -3.4V3.4M-12.5 0H-6.4M-3 -9.5V-3.4M-3 9.5V3.4'); }),
+  SWARM: p => { p.poly(6, 12.5); six(a => p.circle(7.3 * Math.cos(a), 7.3 * Math.sin(a), 2.5)); p.circle(0, 0, 2.5).detail(q => { q.poly(6, 10.9); six(a => q.circle(7.3 * Math.cos(a), 7.3 * Math.sin(a), .7).d('M2.5 0H4.8', false, a)); }); },
+  COIL: p => p.circle(0, 0, 3).arc(10.8, 124, 236).arc(10.8, -56, 56).circle(0, -11, 1.7).circle(0, 11, 1.7)
+    .detail(q => q.circle(0, 0, 5.4).arc(8, 124, 236).arc(8, -56, 56).d('M0 -3V-9.3M0 3V9.3M-10.8 0H-5.4M5.4 0H10.8')),
+  CHAIN: p => p.poly(8, 12, Q / 2).d('M2.5 -7.5L-4.5 1H-.4L-2.5 7.5L4.5 -1H.4Z', true).detail(q => { q.poly(8, 9.6, Q / 2); for (let i = 0; i < 8; i++) q.d('M9.6 0H12', false, Q / 2 + i * Q); }),
+  STASIS: p => { six(a => p.d('M3 0H13M8 0L11 -2.8M8 0L11 2.8', false, a)); p.poly(6, 3.2).detail(q => { q.poly(6, 7.4).circle(0, 0, 1); six(a => q.d('M5.2 0L7.2 -1.9M5.2 0L7.2 1.9', false, a)); }); },
+  SPLITTER: p => p.poly(3, 11.5).d('M-15 0H-5.7M4.5 -4L13 -8.5M11.5 0H15M4.5 4L13 8.5').detail(q => q.poly(3, 7.4).d('M-5.7 0L4.5 -4M-5.7 0L11.5 0M-5.7 0L4.5 4')),
+  ROTOR: p => {
+    for (let i = 0; i < 3; i++) p.d('M2 -2C4 -10 11 -9.5 13.5 -2.6L3 1', true, i * TAU / 3);
+    p.circle(0, 0, 3.2).detail(q => { q.circle(0, 0, 1.2); for (let i = 0; i < 3; i++) q.d('M3 -1.2C6 -6 9 -6 11 -3.2', false, i * TAU / 3); });
+  },
+  WELL: p => {
+    p.circle(0, 0, 12.8);
+    for (let i = 0; i < 3; i++) { const d = new Path2D(); d.ellipse(0, 0, 12.8, 4.6, i * TAU / 6, 0, TAU); p.add(d, false); }
+    p.circle(0, 0, 2).detail(q => { for (let i = 0; i < 12; i++) q.arc(10.2, i * 30, i * 30 + 16); });
+  },
+  AMP: p => p.poly(4, 12.5).d('M-5 1L0 -4L5 1M-5 5L0 0L5 5').detail(q => q.poly(4, 10)),
+  SCOPE: p => p.poly(4, 12.5).circle(0, 0, 4.2).detail(q => q.poly(4, 10).d('M0 -7.5V-2M0 7.5V2M-7.5 0H-2M7.5 0H2')),
+};
+const towerShapes = id => { const p = new Pen(); TOWER_ART[id](p); return p.shapes; };
+
+/** Enemies are faceted solids seen from above. Every colour has its own outline. */
+function enemyShapes(hue, r) {
+  const p = new Pen(), next = (a, i) => a[(i + 1) % a.length];
+  const line = (a, b) => { const d = new Path2D(); d.moveTo(...a); d.lineTo(...b); p.dim = true; p.add(d, false); p.dim = false; };
+  const outline = (a, dim) => { p.dim = !!dim; p.pts(a, false); p.dim = false; };
+  if (hue === 'G') {
+    const a = ring(3, r, 0), z = [-r * .12, -r * .08];
+    a.forEach((v, i) => { p.pts([v, next(a, i), z], false, [.42, .1, .24][i]); line(v, z); });
+    outline(a);
+  } else if (hue === 'B') {
+    const a = ring(6, r, 0), q = ring(3, r * .56, TAU / 12);
+    q.forEach((v, i) => {
+      p.pts([v, a[i * 2], a[i * 2 + 1]], false, [.4, .14, .3][i]).pts([v, a[i * 2 + 1], next(q, i)], false, [.2, .34, .12][i]);
+      line(v, a[i * 2]); line(v, a[i * 2 + 1]); line(v, a[(i * 2 + 2) % 6]);
+    });
+    outline(q, true); outline(a);
+  } else {
+    const red = hue === 'R', squash = v => [v[0] * 1.2, v[1] * .82];
+    const a = red ? ring(4, r, Q) : ring(4, r, 0).map(squash), q = red ? ring(4, r * .52, Q).map(v => [v[0] + r * .08, v[1] - r * .1]) : ring(4, r * .38, 0).map(squash);
+    a.forEach((v, i) => { p.pts([v, next(a, i), next(q, i), q[i]], false, (red ? [.12, .2, .42, .28] : [.16, .24, .42, .3])[i]); line(v, q[i]); });
+    outline(q, true); outline(a);
+  }
+  return p.shapes;
+}
+
+/** Strokes only the blur of a path, by casting its shadow from far outside the canvas. */
+function halo(c, path, color, width, blur, fill) {
+  const m = c.getTransform(), k = Math.hypot(m.a, m.b), far = 20000;
+  c.save();
+  c.setTransform(m.a, m.b, m.c, m.d, m.e - far, m.f);
+  c.shadowColor = color; c.shadowBlur = blur * 1.2 * k; c.shadowOffsetX = far; c.shadowOffsetY = 0;
+  c.lineWidth = width;
+  if (fill) { c.fillStyle = '#000'; c.fill(path); } else { c.strokeStyle = '#000'; c.stroke(path); }
+  c.restore();
+}
+
+/** Draws outlines with their glow. Only for baking into sprites. */
+function drawShapes(c, list, color, width, glow = 1) {
+  c.lineJoin = c.lineCap = 'round';
+  if (glow) for (const [blur, a] of [[5.5, .5], [1.6, .6]]) for (const s of list) if (!s.face && !s.dim) halo(c, s.path, alpha(color, a * glow), width * 1.9, blur);
+  for (const s of list) {
+    if (s.face) { c.fillStyle = alpha(color, s.face); c.fill(s.path); continue; }
+    if (s.filled) { c.fillStyle = '#070d10'; c.fill(s.path); }
+    if (!s.dim) { c.lineWidth = width; c.strokeStyle = color; c.stroke(s.path); }
+  }
+  c.lineWidth = width * .8; c.strokeStyle = alpha(color, .58);
+  for (const s of list) if (s.dim) c.stroke(s.path);
+}
+
+const canvas = (w, h) => Object.assign(document.createElement('canvas'), { width: Math.max(1, Math.ceil(w)), height: Math.max(1, Math.ceil(h)) });
+const lanePath = l => { const d = new Path2D(); l.track.p.forEach((v, i) => i ? d.lineTo(v[0], v[1]) : d.moveTo(v[0], v[1])); return d; };
+
+/** Every picture that is drawn once and reused, for a screen with px pixels to a unit. */
+class Sprites {
+  constructor(px) { this.px = px; this.made = new Map(); }
+  /** A square picture, half units from its centre to each edge. */
+  get(key, half, draw, px = this.px) {
+    let s = this.made.get(key);
+    if (!s) {
+      const b = canvas(half * 2 * px, half * 2 * px), c = b.getContext('2d');
+      c.translate(b.width / 2, b.height / 2); c.scale(px, px);
+      draw(c);
+      this.made.set(key, s = { b, half });
+    }
+    return s;
+  }
+  tower(k) { return this.get('t' + k.id, 22, c => { c.scale(.86, .86); drawShapes(c, towerShapes(k.id), HUE[k.hue], 1); }); }
+  icon(k) { return this.get('i' + k.id, 17, c => drawShapes(c, towerShapes(k.id), HUE[k.hue], .8, 0), this.px * 1.7); }
+  foe(f, h, r) { return this.get('f' + f.id + h, r * 1.25 + 9, c => drawShapes(c, enemyShapes(h, r), HUE[h], .85)); }
+  glyph(h) { return this.get('g' + h, 13, c => drawShapes(c, enemyShapes(h, 10), HUE[h], .8, 0), this.px * 1.5); }
+  glow(h) {
+    return this.get('l' + h, 32, c => {
+      const g = c.createRadialGradient(0, 0, 0, 0, 0, 32);
+      g.addColorStop(0, alpha(HUE[h], .75)); g.addColorStop(.35, alpha(HUE[h], .28)); g.addColorStop(1, alpha(HUE[h], 0));
+      c.fillStyle = g; c.fillRect(-32, -32, 64, 64);
+    }, this.px * .5);
+  }
+  /** The round tower base; lit segments show the level. */
+  base(h, lvl) {
+    return this.get('b' + h + lvl, 17, c => {
+      c.beginPath(); c.arc(0, 0, 15, 0, TAU); c.fillStyle = GROUND; c.fill(); c.fillStyle = alpha(HUE[h], .08); c.fill();
+      for (let i = 0; i < 10; i++) {
+        const lit = i < lvl;
+        c.lineWidth = lit ? 1.15 : .7; c.strokeStyle = lit ? INK : alpha(HUE[h], .32);
+        c.beginPath(); c.arc(0, 0, 14.8, -TAU / 4 + (i + .11) * TAU / 10, -TAU / 4 + (i + .89) * TAU / 10); c.stroke();
+      }
+    });
+  }
+  board(l) {
+    if (this.boardOf === l) return this.boardArt;
+    const w = COLS * CELL, h = ROWS * CELL, b = canvas(w * this.px, h * this.px), c = b.getContext('2d'), path = lanePath(l);
+    let seed = l.hp * 1000 + 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    c.scale(this.px, this.px);
+    c.lineJoin = 'miter'; c.lineCap = 'square'; c.miterLimit = 8;
+    halo(c, path, alpha(l.color, .22), 74, 22);
+    c.lineWidth = .5; c.strokeStyle = alpha(l.color, .2); c.beginPath();
+    for (let i = 0; i <= COLS; i++) { c.moveTo(i * CELL, 0); c.lineTo(i * CELL, h); }
+    for (let j = 0; j <= ROWS; j++) { c.moveTo(0, j * CELL); c.lineTo(w, j * CELL); }
+    c.stroke();
+    c.lineWidth = .7; c.strokeStyle = alpha(l.color, .7); c.beginPath();
+    for (let i = 0; i <= COLS; i++) for (let j = 0; j <= ROWS; j++) { const x = i * CELL, y = j * CELL; c.moveTo(x - 2, y); c.lineTo(x + 2, y); c.moveTo(x, y - 2); c.lineTo(x, y + 2); }
+    c.stroke();
+    for (let i = 0; i < 70; i++) { c.fillStyle = alpha(l.color, .3 + rnd() * .6); c.beginPath(); c.arc(rnd() * w, rnd() * h, .35 + rnd() * .5, 0, TAU); c.fill(); }
+    halo(c, path, alpha(l.color, .55), 34, 5);
+    for (const [width, color] of [[33, l.color], [31.3, '#060b0e'], [26, alpha(l.color, .4)], [25, '#060b0e']]) { c.lineWidth = width; c.strokeStyle = color; c.stroke(path); }
+    c.lineWidth = .75; c.strokeStyle = alpha(l.color, .5);
+    for (let d = 18; d < l.track.length - 16; d += 20) {
+      const [x, y, a] = l.track.at(d);
+      c.save(); c.translate(x, y); c.rotate(a); c.beginPath(); c.moveTo(-2, -3.5); c.lineTo(1.5, 0); c.lineTo(-2, 3.5); c.stroke(); c.restore();
+    }
+    if (l.core) {
+      const [x, y] = l.track.p[l.track.p.length - 1];
+      c.save(); c.translate(x, y);
+      drawShapes(c, new Pen().poly(8, 15.5, Q / 2).poly(8, 12.5, Q / 2).poly(8, 6, Q / 2).shapes, INK, .9);
+      c.fillStyle = WHITE; c.beginPath(); c.arc(0, 0, 2.4, 0, TAU); c.fill(); c.restore();
+    }
+    this.boardOf = l;
+    return this.boardArt = b;
+  }
+  thumb(l, w, h) {
+    const key = 'm' + l.id;
+    if (!this.made.has(key)) {
+      const b = canvas(w * this.px, h * this.px), c = b.getContext('2d'), k = Math.min(w / (COLS * CELL), (h - 6) / (ROWS * CELL)), path = lanePath(l);
+      c.scale(this.px, this.px); c.translate((w - COLS * CELL * k) / 2, (h - ROWS * CELL * k) / 2); c.scale(k, k);
+      c.lineWidth = .4 / k; c.strokeStyle = alpha(l.color, .16); c.beginPath();
+      for (let i = -12; i <= COLS + 12; i++) { c.moveTo(i * CELL, -200); c.lineTo(i * CELL, 600); }
+      for (let j = -5; j <= ROWS + 5; j++) { c.moveTo(-400, j * CELL); c.lineTo(1100, j * CELL); }
+      c.stroke();
+      c.lineJoin = 'miter'; c.miterLimit = 8;
+      halo(c, path, alpha(l.color, .4), 48, 14);
+      c.lineWidth = 30; c.strokeStyle = l.color; c.stroke(path);
+      c.lineWidth = 30 - 1.7 / k; c.strokeStyle = '#060b0e'; c.stroke(path);
+      c.lineWidth = .6 / k; c.strokeStyle = alpha(l.color, .7); c.setLineDash([5, 16]); c.stroke(path);
+      this.made.set(key, b);
+    }
+    return this.made.get(key);
+  }
+}
+
+/** The boss: a turning geodesic sphere, projected afresh every frame. */
+const geodesic = (() => {
+  const t = (1 + Math.sqrt(5)) / 2, unit = v => { const l = Math.hypot(...v); return v.map(a => a / l); };
+  const V = [[-1, t, 0], [1, t, 0], [-1, -t, 0], [1, -t, 0], [0, -1, t], [0, 1, t], [0, -1, -t], [0, 1, -t], [t, 0, -1], [t, 0, 1], [-t, 0, -1], [-t, 0, 1]].map(unit);
+  const base = [[0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11], [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8], [3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9], [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]];
+  const mids = {}, mid = (a, b) => mids[Math.min(a, b) + '_' + Math.max(a, b)] ??= V.push(unit(V[a].map((q, i) => q + V[b][i]))) - 1;
+  const faces = base.flatMap(([a, b, c]) => { const x = mid(a, b), y = mid(b, c), z = mid(c, a); return [[a, x, z], [b, y, x], [c, z, y], [x, y, z]]; });
+  const edges = [...new Set(faces.flatMap(f => [[0, 1], [1, 2], [2, 0]].map(([i, j]) => Math.min(f[i], f[j]) + '_' + Math.max(f[i], f[j]))))].map(k => k.split('_').map(Number));
+  return function draw(c, x, y, r, time, sprites, width = .8) {
+    const color = HUE.V, ca = Math.cos(time * .7), sa = Math.sin(time * .7), tilt = .45 + .3 * Math.sin(time * .4), cb = Math.cos(tilt), sb = Math.sin(tilt);
+    const o = V.map(([a, b, d]) => { const q = d * ca - a * sa; return [(a * ca + d * sa) * r, (b * cb - q * sb) * r, b * sb + q * cb]; });
+    c.save(); c.translate(x, y); c.lineCap = c.lineJoin = 'round';
+    c.globalCompositeOperation = 'lighter'; c.drawImage(sprites.glow('V').b, -r * 2.1, -r * 2.1, r * 4.2, r * 4.2); c.globalCompositeOperation = 'source-over';
+    c.fillStyle = 'rgba(13,7,20,.7)'; c.beginPath(); c.arc(0, 0, r, 0, TAU); c.fill();
+    const trace = front => { c.beginPath(); for (const [i, j] of edges) if (o[i][2] + o[j][2] > 0 === front) { c.moveTo(o[i][0], o[i][1]); c.lineTo(o[j][0], o[j][1]); } c.stroke(); };
+    c.lineWidth = width * .7; c.strokeStyle = alpha(color, .3); trace(false);
+    for (const f of faces) {
+      const [a, b, d] = f.map(i => o[i]), z = a[2] + b[2] + d[2];
+      if (z <= 0) continue;
+      const lit = (-(a[0] + b[0] + d[0]) * .5 - (a[1] + b[1] + d[1]) * .7) / (3 * r) + z * .13;
+      c.fillStyle = alpha(color, .06 + Math.max(0, lit) * .42);
+      c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.lineTo(d[0], d[1]); c.fill();
+    }
+    c.lineWidth = width * 3.4; c.strokeStyle = alpha(color, .22); trace(true);
+    c.lineWidth = width; c.strokeStyle = color; trace(true);
+    for (const [spin, a] of [[.35, 1], [-.22, .5]]) { c.strokeStyle = alpha(color, a); c.beginPath(); for (const [u, v] of ring(8, r * 1.2, time * spin)) c.lineTo(u, v); c.closePath(); c.stroke(); }
+    c.strokeStyle = alpha(color, .6); c.lineWidth = width * .8; c.beginPath();
+    for (let i = 0; i < 48; i++) { const a = i * TAU / 48 - time * .1, e = r * (i % 6 ? 1.34 : 1.42); c.moveTo(r * 1.3 * Math.cos(a), r * 1.3 * Math.sin(a)); c.lineTo(e * Math.cos(a), e * Math.sin(a)); }
+    c.stroke();
+    c.fillStyle = 'rgba(255,255,255,.35)'; c.beginPath(); c.arc(0, 0, r * .24, 0, TAU); c.fill();
+    c.fillStyle = WHITE; c.beginPath(); c.arc(0, 0, r * .13, 0, TAU); c.fill();
+    c.restore();
+  };
+})();
+
+// Sound effects, made from scratch the first time the player touches the game: browsers allow no sound before that.
+const Sound = (() => {
+  const RATE = 22050;
+  let ctx = null, out = null;
+  const buffers = {}, last = {};
+  const make = (dur, vol, f) => {
+    const n = Math.floor(RATE * dur), b = ctx.createBuffer(1, n, RATE), d = b.getChannelData(0);
+    for (let i = 0; i < n; i++) d[i] = Math.max(-1, Math.min(1, f(i / RATE, i / n) * vol * Math.min(1, (1 - i / n) * 12, i / 40)));
+    return b;
+  };
+  const sine = Math.sin, square = p => Math.sin(p) > 0 ? .6 : -.6;
+  const sweep = (a, b, shape = sine) => { let p = 0; return (t, k) => { p += TAU * a * (b / a) ** k / RATE; return shape(p) * (1 - k) ** 1.6; }; };
+  const noise = c => { let v = 0; return (t, k) => { v += (Math.random() * 2 - 1 - v) * c * (1 - k * .8); return v * 2.2 * (1 - k) ** 2; }; };
+  const both = (a, b, m) => (t, k) => a(t, k) + m * b(t, k);
+  const notes = (ns, s) => t => { const i = Math.min(ns.length - 1, Math.floor(t / s)); return (sine(TAU * ns[i] * t) + sine(TAU * ns[i] * 2 * t) / 2) * Math.exp(-(t - i * s) * 7) * .6; };
+  const zap = sweep(900, 240, square);
+  // name: [seconds, loudness in the file, wave, playing volume, shortest gap in ms]
+  const LIST = {
+    laser: [.09, .22, sweep(1900, 700), .3, 90], zap: [.14, .2, (t, k) => zap(t, k) * (.6 + .4 * sine(t * 900)), .4, 130],
+    launch: [.16, .4, noise(.35), .5, 120], blast: [.4, .55, both(noise(.16), sweep(130, 40), .7), .55, 130],
+    kill: [.12, .25, sweep(520, 1250), .5, 70], leak: [.35, .35, sweep(330, 110, square), .9, 150],
+    place: [.12, .4, (t, k) => (sine(TAU * 660 * t) + sine(TAU * 990 * t)) * .5 * (1 - k) ** 2, .8, 0], tap: [.04, .25, sweep(1400, 900), .6, 0],
+    wave: [.4, .35, notes([330, 440, 660], .09), .8, 0], win: [1.4, .5, notes([440, 554, 659, 880, 1109], .16), 1, 0],
+    lose: [1.2, .5, notes([440, 370, 311, 220], .22), 1, 0], boss: [.9, .6, both(noise(.2), sweep(300, 50), .8), 1, 0],
+  };
+  return {
+    on: true,
+    /** Call from a tap, click or key press. */
+    unlock() {
+      if (ctx) { if (ctx.state !== 'running') ctx.resume().catch(() => {}); return; }
+      const A = window.AudioContext || window.webkitAudioContext;
+      if (!A) return;
+      try {
+        ctx = new A(); out = ctx.createDynamicsCompressor(); out.connect(ctx.destination);
+        for (const n in LIST) buffers[n] = make(LIST[n][0], LIST[n][1], LIST[n][2]);
+      } catch { ctx = null; }
+    },
+    play(name) {
+      const now = performance.now();
+      if (!this.on || !ctx || ctx.state !== 'running' || now - (last[name] || -1e9) < LIST[name][4]) return;
+      last[name] = now;
+      const s = ctx.createBufferSource(), g = ctx.createGain();
+      s.buffer = buffers[name]; g.gain.value = LIST[name][3];
+      s.connect(g).connect(out); s.start();
+    },
+  };
+})();
+
+// Every screen, input, effects and saving.
+// Everything is laid out in units: a wide screen is at least 900 by 412 of them, an upright one stacks the panel under the map.
+const view = document.getElementById('game');
+let c = view.getContext('2d');
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem('phosphor.' + k)) ?? d; } catch { return d; } },
+  set(k, v) { try { v === null ? localStorage.removeItem('phosphor.' + k) : localStorage.setItem('phosphor.' + k, JSON.stringify(v)); } catch { this.memory[k] = v; } },
+  memory: {},
+};
+const ui = {
+  screen: 'title', before: 'title', game: null, paused: false, building: null, chosen: null, sure: false, ended: 0,
+  speed: store.get('speed', 1), auto: store.get('auto', false), saved: store.get('save', null),
+  reduced: store.get('reduced', matchMedia('(prefers-reduced-motion: reduce)').matches),
+};
+Sound.on = store.get('sound', true);
+const records = store.get('records', {});
+const record = l => records[l.id] ??= { stars: 0, best: 0 };
+const totalStars = () => LEVELS.reduce((s, l) => s + record(l).stars, 0);
+
+let u = 1, vw = 915, vh = 412, tall = false, dpr = 1, sprites, bx = 16, by = 52, titleArt = null;
+let panel = { x: 703, y: 0, s: 1, h: 412 }; // where the side panel is drawn, its scale, and its own height
+let clock = 0, lastT = 0, debt = 0, idle = 0, shake = 0, toast = '', toastT = 0, queued = false;
+let sparks = [], rings = [], hits = [], at = { x: 0, y: 0, s: 1 };
+let pressed = null, ghost = null, aiming = false, lift = 0, mouse = null;
+const rand = (a = 1) => Math.random() * a;
+
+// ---- layout and loop
+
+function layout() {
+  const r = view.getBoundingClientRect(), w = Math.max(1, r.width), h = Math.max(1, r.height);
+  dpr = Math.min(2, window.devicePixelRatio || 1);
+  view.width = Math.round(w * dpr); view.height = Math.round(h * dpr);
+  const was = tall;
+  tall = h > w * 1.08;
+  const playing = ui.screen === 'game';
+  u = tall ? (playing ? w / 688 : Math.min(w / 480, h / 830)) : Math.min(h / 412, w / 900);
+  vw = w / u; vh = h / u;
+  if (tall) {
+    bx = (vw - COLS * CELL) / 2; by = 56;
+    const top = by + ROWS * CELL + 14, room = vh - top, s = Math.min(room / 416, vw / 216);
+    panel = { x: 0, y: top, s, h: room / s, left: (vw - 212 * s) / 2 };
+  } else {
+    bx = Math.max(8, (vw - 212 - COLS * CELL) / 2); by = 52 + (vh - 412) / 2;
+    panel = { x: vw - 212, y: 0, s: 1, h: vh, left: vw - 212 };
+  }
+  const px = u * dpr;
+  if (!sprites || Math.abs(sprites.px - px) > .001 || was !== tall) sprites = new Sprites(px);
+  titleArt = null;
+  redraw();
+}
+const redraw = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+function frame(now) {
+  queued = false;
+  if (lastT) advance(Math.max(0, Math.min(.05, (now - lastT) / 1000)));
+  lastT = now;
+  render();
+  const still = ui.reduced && ui.screen === 'title';
+  if (!document.hidden && !still && (ui.screen === 'title' || ui.screen === 'game' && !ui.paused)) redraw(); else lastT = 0;
+}
+function show(s) {
+  const resize = tall && (s === 'game') !== (ui.screen === 'game');
+  ui.screen = s; ui.sure = false; lastT = 0; mouse = null;
+  if (resize) layout();
+  redraw();
+}
+function save() {
+  const g = ui.game;
+  if (!g) return;
+  if (g.result === 'PLAYING') { if (g.wave > 0 || g.towers.length) store.set('save', ui.saved = g.save()); } else store.set('save', ui.saved = null);
+}
+function start(g, held = false) {
+  Object.assign(ui, { game: g, paused: held, building: null, chosen: null, ended: 0 });
+  ghost = null; aiming = false; debt = idle = toastT = shake = 0; sparks = []; rings = [];
+  show('game');
+}
+/** One step back; false when there is nowhere left to go. */
+function back() {
+  const g = ui.game;
+  if (ui.screen === 'title') return false;
+  if (ui.screen === 'settings') show(ui.before);
+  else if (ui.screen !== 'game') show('title');
+  else if (g.result !== 'PLAYING') { save(); show('maps'); }
+  else if (ui.building || ui.chosen) { ui.building = ui.chosen = ghost = null; redraw(); }
+  else { ui.paused = !ui.paused; ui.sure = false; if (ui.paused) save(); redraw(); }
+  return true;
+}
+
+function advance(dt) {
+  clock += dt;
+  const g = ui.game;
+  if (ui.screen !== 'game' || !g || ui.paused) return;
+  toastT -= dt; shake -= dt;
+  for (const s of sparks) { s.age += dt; const k = dt * (1 - s.age / s.life); s.x += s.vx * k; s.y += s.vy * k; }
+  sparks = sparks.filter(s => s.age < s.life);
+  for (const r of rings) r.age += dt;
+  rings = rings.filter(r => r.age < r.life);
+  if (g.result !== 'PLAYING') { if (!ui.ended) finish(g); ui.ended += dt; return; }
+  debt += dt * ui.speed;
+  const fought = g.fighting;
+  while (debt >= 1 / 60) { g.step(1 / 60); debt -= 1 / 60; }
+  if (fought && !g.fighting) save();
+  if (ui.auto && !g.fighting && g.wave > 0 && g.wave < LAST_WAVE) { idle += dt; if (idle > 2) send(g); } else idle = 0;
+  for (const e of g.events) feel(e);
+  g.events.length = 0;
+}
+function finish(g) {
+  Sound.play(g.result === 'WON' ? 'win' : 'lose');
+  ui.building = ui.chosen = ghost = null; aiming = false;
+  const r = record(g.level);
+  r.stars = Math.max(r.stars, g.stars); r.best = Math.max(r.best, g.wave);
+  store.set('records', records); save();
+}
+function send(g) {
+  idle = 0;
+  if (!g.sendWave()) return;
+  record(g.level).best = Math.max(record(g.level).best, g.wave);
+  store.set('records', records);
+  Sound.play(Waves.of(g.level, g.wave).foe === FOES.BOSS ? 'boss' : 'wave');
+}
+
+// ---- effects
+
+function burst(x, y, color, n, v, len = 5) {
+  if (ui.reduced) return;
+  for (n = Math.min(n, 420 - sparks.length); n > 0; n--) { const a = rand(TAU), s = v * (.35 + rand()); sparks.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: .22 + rand(.35), color, len: len * (.4 + rand()), age: 0 }); }
+}
+const ripple = (x, y, from, to, life, color) => { if (rings.length < 60) rings.push({ x, y, from, to, life, color, age: 0 }); };
+const say = s => { toast = s; toastT = 1.8; };
+function feel({ type, x, y, hue, value }) {
+  const k = HUE[hue];
+  switch (type) {
+    case 'HIT': burst(x, y, k, 2, 60, 4); break;
+    case 'SHOT': Sound.play(hue === 'B' ? 'zap' : 'laser'); break;
+    case 'LAUNCH': Sound.play('launch'); break;
+    case 'BLAST': ripple(x, y, 4, value, .3, k); burst(x, y, GOLD, 7, 110); Sound.play('blast'); break;
+    case 'KILL': burst(x, y, k, 12, 95, 7); ripple(x, y, 3, 16, .25, k); Sound.play('kill'); break;
+    case 'BOSS_DOWN': burst(x, y, k, 90, 240, 14); burst(x, y, WHITE, 30, 170); for (let i = 1; i < 5; i++) ripple(x, y, 8, 45 * i, .4 + i * .12, k); shake = .4; say('+1 core'); Sound.play('boss'); break;
+    case 'LEAK': shake = .25; ripple(x, y, 6, 40, .4, RED); Sound.play('leak'); break;
+    case 'FREEZE': ripple(x, y, 10, value, .45, k); Sound.play('zap'); break;
+    case 'PULL': for (let i = 0; i < 3; i++) ripple(x, y, value - i * 16, 12, .5, k); Sound.play('zap'); break;
+    case 'INTEREST': say(`+$${value} interest`);
+  }
+}
+
+// ---- drawing helpers
+
+function text(s, x, y, size, color = INK, strong = false, align = 'left') {
+  c.font = `${strong ? 600 : 400} ${size}px Oxanium, "Trebuchet MS", sans-serif`;
+  c.fillStyle = color; c.textAlign = align;
+  c.fillText(s, x, y);
+  return c.measureText(s).width;
+}
+/** Wraps to width w; returns the baseline after the last line. */
+function para(s, x, y, w, size, color = MUTED) {
+  let line = '';
+  c.font = `400 ${size}px Oxanium, "Trebuchet MS", sans-serif`;
+  for (const word of s.split(' ')) {
+    const next = line ? line + ' ' + word : word;
+    if (line && c.measureText(next).width > w) { text(line, x, y, size, color); y += size * 1.3; line = word; } else line = next;
+  }
+  text(line, x, y, size, color);
+  return y + size * 1.3;
+}
+function sprite(s, x, y, k = 1, turn = 0) {
+  const h = s.half * k;
+  if (!turn) return c.drawImage(s.b, x - h, y - h, h * 2, h * 2);
+  c.save(); c.translate(x, y); c.rotate(turn); c.drawImage(s.b, -h, -h, h * 2, h * 2); c.restore();
+}
+function glow(hue, x, y, r, a) {
+  if (ui.reduced) return;
+  c.globalAlpha = Math.max(0, Math.min(1, a)); c.globalCompositeOperation = 'lighter';
+  sprite(sprites.glow(hue), x, y, r / 32);
+  c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+}
+function box(l, t, r, b, fill, line, width = .8, round = 3) {
+  c.beginPath();
+  if (c.roundRect) c.roundRect(l, t, r - l, b - t, round); else c.rect(l, t, r - l, b - t);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (line) { c.lineWidth = width; c.strokeStyle = line; c.stroke(); }
+}
+/** Declares a button while it is drawn. Returns 2 when pressed, 1 when the mouse is over it. */
+function button(l, t, r, b, act, enabled = true, drag = null) {
+  const h = { l: at.x + l * at.s, t: at.y + t * at.s, r: at.x + r * at.s, b: at.y + b * at.s, act, drag };
+  if (!enabled) return 0;
+  hits.push(h);
+  if (pressed && Math.abs(pressed.l - h.l) < .5 && Math.abs(pressed.t - h.t) < .5) return 2;
+  return mouse && !pressed && inside(h, mouse) ? 1 : 0;
+}
+const inside = (h, p) => p.x >= h.l && p.x <= h.r && p.y >= h.t && p.y <= h.b;
+/** The bright, glowing kind of button. */
+function primary(l, t, r, b, label, act, side = '', enabled = true, size = 17) {
+  const s = button(l, t, r, b, act, enabled);
+  if (enabled && !ui.reduced) for (let i = 3; i > 0; i--) box(l - i * 1.6, t - i * 1.6, r + i * 1.6, b + i * 1.6, null, alpha(GREEN, s ? .17 : .1), 2.4, 3 + i * 1.6);
+  box(l, t, r, b, !enabled ? GROUND : s === 2 ? '#1b6b44' : s ? '#124029' : '#0c2e1d', enabled ? GREEN : EDGE, 1);
+  const y = (t + b) / 2 + size * .35;
+  text(label, l + 14, y, size, enabled ? INK : OFF, true);
+  if (side) text(side, r - 14, y, 13, enabled ? INK : OFF, true, 'right');
+}
+function plain(l, t, r, b, label, act, size = 15, center = false, on = false) {
+  const s = button(l, t, r, b, act);
+  box(l, t, r, b, s === 2 || on ? '#0f2c1f' : s ? '#0a1816' : GROUND, on || s ? GREEN : '#3f6a60');
+  text(label, center ? (l + r) / 2 : l + 16, (t + b) / 2 + size * .35, size, INK, !center, center ? 'center' : 'left');
+}
+function iconButton(l, t, on, act, draw) {
+  const s = button(l, t, l + 44, t + 40, act);
+  box(l, t, l + 44, t + 40, on || s === 2 ? '#0f2c1f' : PANEL, on || s ? GREEN : EDGE);
+  draw(l + 22, t + 20, on ? GREEN : '#d7ebe5');
+}
+function strokes(color, w, ...q) {
+  c.strokeStyle = color; c.lineWidth = w; c.beginPath();
+  for (let i = 0; i < q.length; i += 4) { c.moveTo(q[i], q[i + 1]); c.lineTo(q[i + 2], q[i + 3]); }
+  c.stroke();
+}
+function circle(x, y, r, fill, line, w = .9) {
+  c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (line) { c.strokeStyle = line; c.lineWidth = w; c.stroke(); }
+}
+function star(x, y, r, on) {
+  c.beginPath();
+  for (let i = 0; i < 10; i++) { const a = -TAU / 4 + i * TAU / 10, q = i % 2 ? r * .42 : r; c.lineTo(x + q * Math.cos(a), y + q * Math.sin(a)); }
+  c.closePath(); c.lineWidth = .8;
+  if (on) { c.fillStyle = GOLD; c.fill(); }
+  c.strokeStyle = on ? GOLD : '#5b726d'; c.stroke();
+}
+/** A soft halo, a coloured line and a white-hot core. */
+function beam(x0, y0, x1, y1, color, w) {
+  if (!ui.reduced) for (let i = 5; i > 0; i--) strokes(alpha(color, .035 * (7 - i)), w * (1.3 + i * 1.5), x0, y0, x1, y1);
+  strokes(color, w * 1.3, x0, y0, x1, y1); strokes(WHITE, w * .5, x0, y0, x1, y1);
+}
+function bolt(x0, y0, x1, y1, color, k) {
+  const len = Math.max(1, Math.hypot(x1 - x0, y1 - y0)), n = Math.max(3, Math.min(14, Math.floor(len / 9)));
+  for (const faint of [false, true]) {
+    c.beginPath(); c.moveTo(x0, y0);
+    for (let i = 1; i < n; i++) { const j = (rand() - .5) * 2 * k * (faint ? 2 : 1); c.lineTo(x0 + (x1 - x0) * i / n - (y1 - y0) / len * j, y0 + (y1 - y0) * i / n + (x1 - x0) / len * j); }
+    c.lineTo(x1, y1);
+    for (const [col, w] of faint ? [[alpha(color, .5), .5]] : [[alpha(color, ui.reduced ? 0 : .2), 5], [color, 1.2], [WHITE, .45]]) { c.strokeStyle = col; c.lineWidth = w; c.stroke(); }
+  }
+}
+
+// ---- screens
+
+function render() {
+  hits = []; at = { x: 0, y: 0, s: 1 };
+  c.setTransform(dpr * u, 0, 0, dpr * u, 0, 0);
+  c.fillStyle = GROUND; c.fillRect(0, 0, vw, vh);
+  c.lineCap = c.lineJoin = 'round'; c.textBaseline = 'alphabetic';
+  ({ title, maps, towers, settings, game: play })[ui.screen]();
+  view.style.cursor = mouse && hits.some(h => inside(h, mouse)) ? 'pointer' : ui.building && ghost ? 'crosshair' : 'default';
+}
+function header(y, s) {
+  iconButton(24, y, false, back, (x, m, k) => strokes(k, 1.2, x + 3, m - 6, x - 4, m, x - 4, m, x + 3, m + 6));
+  text(s, 82, y + 28, 24, INK, true);
+}
+const menuTop = () => tall ? 12 : 12 + (vh - 412) / 2;
+const openSettings = from => { ui.before = from; show('settings'); };
+
+function title() {
+  const top = tall ? vh - 412 : (vh - 412) / 2, dx = vw - 915, mt = tall ? Math.max(0, (vh - 412 - 400) / 2) : top;
+  titleArt ??= paintTitle(dx, top);
+  c.drawImage(titleArt, 0, 0, vw, vh);
+  c.save(); c.translate(dx, top);
+  const x = 690, y = 124 + Math.sin(clock * .8) * 4, f = .85 + .15 * Math.sin(clock * 23);
+  beam(530, 226, x - 46, y + 38, GREEN, 1.8 * f);
+  bolt(664, 279, x - 6, y + 66, HUE.B, 8);
+  geodesic(c, x, y, 64, clock, sprites, .85);
+  glow('G', x - 46, y + 38, 24 * f, .9);
+  const k = (clock * .55) % 1;
+  shell(826 + (x + 60 - 826) * k, 226 + (y + 56 - 226) * k, -142 * TAU / 360, 1.9);
+  if (k > .94) glow('R', x + 60, y + 56, 40, 1);
+  [['G', 545, 64], ['R', 818, 52], ['B', 872, 112], ['G', 566, 140], ['V', 800, 130]].forEach(([h, ex, ey], i) =>
+    sprite(sprites.foe(FOES.TANK, h, 12), ex + Math.sin(clock * .5 + i) * 6, ey + Math.cos(clock * .7 + i * 2) * 5, 1.15, clock * .25 * (i % 2 ? -1 : 1)));
+  c.restore();
+
+  c.font = '600 66px Oxanium, "Trebuchet MS", sans-serif'; c.textAlign = 'left';
+  c.fillStyle = alpha(GREEN, .1); c.fillText('Phosphor', 40, mt + 97);
+  for (const [w, col] of [[7, alpha(GREEN, .06)], [4, alpha(GREEN, .12)], [1, '#a9ffd0']]) { c.lineWidth = w; c.strokeStyle = col; c.strokeText('Phosphor', 40, mt + 97); }
+  text('Vector tower defense', 41, mt + 132, 17, '#c4d8d3');
+  const r = tall ? vw - 40 : 290, old = ui.saved && Game.load(ui.saved);
+  let b = mt + 160;
+  if (old) {
+    primary(40, b, r, b + 56, `Continue, wave ${Math.max(1, old.wave)}`, () => start(old, true), '', true, 19);
+    b += 66;
+    plain(40, b, r, b + 46, 'New game', () => show('maps'), 16);
+    b += 56;
+  } else { primary(40, b, r, b + 56, 'Play', () => show('maps'), '', true, 19); b += 66; }
+  plain(40, b, r, b + 46, 'Towers', () => show('towers'), 16);
+  plain(40, b + 56, r, b + 102, 'Settings', () => openSettings('title'), 16);
+}
+
+/** Stars, mountains, floor and tower stands: the still part of the title screen. */
+function paintTitle(dx, top) {
+  const b = canvas(vw * u * dpr, vh * u * dpr), c = b.getContext('2d'), hy = 214 + top, teal = '#4fd6b4';
+  let seed = 11; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const line = (x, y, x1, y1) => { c.beginPath(); c.moveTo(x, y); c.lineTo(x1, y1); c.stroke(); };
+  c.scale(u * dpr, u * dpr); c.lineJoin = 'round';
+  c.fillStyle = GROUND; c.fillRect(0, 0, vw, vh);
+  for (let i = 0; i < 150; i++) { c.fillStyle = alpha('#cfeee6', .2 + rnd() * .7); c.beginPath(); c.arc(rnd() * vw, rnd() * hy, .3 + rnd() * .6, 0, TAU); c.fill(); }
+  for (const [m, h, a] of [[24, 62, .45], [38, 30, .8]]) {
+    const n = Math.max(8, Math.round(m * vw / 915)), q = Array.from({ length: n + 1 }, (_, i) => [i * vw / n, hy - h * (.25 + rnd() * .75) * (.45 + .55 * Math.abs(Math.cos(i * 3.6 / n + .5)))]);
+    c.beginPath(); c.moveTo(-5, hy); q.forEach(v => c.lineTo(...v)); c.lineTo(vw + 5, hy); c.closePath();
+    c.fillStyle = '#050b0e'; c.fill(); c.lineWidth = .8; c.strokeStyle = alpha(teal, a); c.stroke();
+    c.lineWidth = .5; c.strokeStyle = alpha(teal, a * .5);
+    q.forEach((v, i) => { line(v[0], v[1], v[0] - 14, hy); line(v[0], v[1], v[0] + 18, hy); if (i < n) line(v[0], v[1], (v[0] + q[i + 1][0]) / 2, hy); });
+  }
+  c.lineWidth = .6; c.strokeStyle = alpha('#38a98c', .5);
+  for (let i = -30; i <= 30; i++) line(640 + dx + i * 9, hy, 640 + dx + i * 85 * (vh - hy) / 198, vh);
+  for (let j = 0; j < 15; j++) { const y = hy + (vh - hy) * (j / 14) ** 2.2; line(0, y, vw, y); }
+  const sky = new Path2D(`M0 ${hy}H${vw}`);
+  halo(c, sky, alpha(GREEN, .45), 6, 6); c.lineWidth = .8; c.strokeStyle = '#c9ffe0'; c.stroke(sky);
+  c.translate(dx, top);
+  for (const [id, x, y, s, turn] of [['LANCE', 500, 248, 2.5, -37], ['MORTAR', 848, 250, 2.3, -142], ['CHAIN', 664, 312, 2.8, 0]]) {
+    const color = HUE[KINDS[id].hue], oct = (r, dy) => ring(8, r * s, Q / 2).map(v => [v[0], v[1] * .3 + dy * s]);
+    const trace = (q, a) => { c.beginPath(); q.forEach(v => c.lineTo(...v)); c.closePath(); c.fillStyle = '#060c0f'; c.fill(); c.lineWidth = .8; c.strokeStyle = alpha(color, a); c.stroke(); };
+    c.save(); c.translate(x, y);
+    const pool = new Path2D(); pool.ellipse(0, 22 * s, 24 * s, 8 * s, 0, 0, TAU); halo(c, pool, alpha(color, .28), 0, 10, true);
+    const a = oct(15, 17), d = oct(19, 22);
+    trace(d, 1); a.forEach((v, i) => line(...v, ...d[i])); trace(a, 1); trace(oct(11, 17), .5);
+    c.strokeStyle = color; line(-3 * s, 17 * s, 0, 4 * s); line(3 * s, 17 * s, 0, 4 * s);
+    c.rotate(turn * TAU / 360); c.scale(s, s); drawShapes(c, towerShapes(id), color, 1 / s, .8);
+    c.restore();
+  }
+  return b;
+}
+
+function maps() {
+  const y = menuTop(), got = totalStars(), cols = tall ? 2 : 3, cw = (vw - 48 - 12 * (cols - 1)) / cols;
+  header(y, 'Choose a map');
+  const w = text(`${got} of ${LEVELS.length * 3}`, vw - 24, y + 26, 16, INK, false, 'right');
+  star(vw - 24 - w - 14, y + 20, 7.5, true);
+  if (ui.saved) text('Starting a new game replaces your saved one', vw / 2 + (tall ? 0 : 20), tall ? y + 590 : y + 26, 13, MUTED, false, 'center');
+  LEVELS.forEach((l, i) => {
+    const x = 24 + (i % cols) * (cw + 12), t = y + 50 + Math.floor(i / cols) * 172, open = got >= l.starsNeeded, r = record(l);
+    const s = button(x, t, x + cw, t + 160, () => { Sound.play('tap'); start(new Game(l)); }, open);
+    box(x, t, x + cw, t + 160, s === 2 ? '#10201f' : '#080e10', s ? WHITE : alpha(l.color, .4));
+    c.globalAlpha = open ? 1 : .3; c.drawImage(sprites.thumb(l, cw - 2, 116), x + 1, t + 1, cw - 2, 116); c.globalAlpha = 1;
+    const n = text(l.label, x + 12, t + 145, 16, INK, true), tried = r.best > 0 && !r.stars;
+    text(tried ? (tall ? `wave ${r.best}` : `${l.difficulty}, reached wave ${r.best}`) : l.difficulty, x + 20 + n, t + 145, 13, MUTED);
+    if (open) for (let j = 0; j < 3; j++) star(x + cw - 58 + j * 19, t + 140, 7, j < r.stars);
+    else text(`Needs ${l.starsNeeded} stars`, x + cw - 12, tall ? t + 20 : t + 145, 13, MUTED, false, 'right');
+  });
+}
+
+function towers() {
+  const y = menuTop(), cols = tall ? 2 : 4, cw = (vw - 48 - 12 * (cols - 1)) / cols;
+  header(y, 'Towers');
+  if (tall) text('Double damage to the matching shape', 24, y + 752, 14, MUTED); else text('Each colour deals double damage to its matching shape', vw - 24, y + 25, 14, MUTED, false, 'right');
+  [['G', 'Beam', 'Never misses'], ['R', 'Burst', 'Splash damage'], ['B', 'Arc', 'Slows and jumps'], ['V', 'Prism', 'Hits many at once']].forEach(([h, n, d], i) => {
+    const x = 24 + (i % cols) * (cw + 12), t = y + 50 + Math.floor(i / cols) * 346, k = HUE[h];
+    box(x, t, x + cw, t + 334, '#080e10', alpha(k, .45)); box(x, t, x + cw, t + 50, alpha(k, .11), alpha(k, .5));
+    text(n, x + 12, t + 22, 18, k, true); text(d, x + 12, t + 39, 12);
+    sprite(sprites.glyph(h), x + cw - 28, t + 25, 1.2);
+    SHOP.filter(q => q.hue === h).forEach((q, j) => {
+      const m = t + 50 + j * 94.6;
+      if (j) strokes('#1c2c2a', .8, x, m, x + cw, m);
+      sprite(sprites.icon(q), x + 36, m + 47, 1.6);
+      text(q.label, x + 70, m + 34, 15, INK, true); text('$' + q.cost, x + cw - 10, m + 34, 13, GOLD, false, 'right');
+      para(q.about, x + 70, m + 51, cw - 78, 12);
+    });
+  });
+}
+
+const canFill = () => document.fullscreenEnabled && document.documentElement.requestFullscreen;
+function settings() {
+  const y = menuTop(), rows = [
+    ['Sound', 'Shots, blasts and alerts', Sound.on, () => { Sound.on = !Sound.on; store.set('sound', Sound.on); }],
+    ['Send waves automatically', 'Two seconds after the field is clear', ui.auto, () => { ui.auto = !ui.auto; store.set('auto', ui.auto); }],
+    ['Reduced effects', 'Less glow, no sparks or shaking', ui.reduced, () => { ui.reduced = !ui.reduced; store.set('reduced', ui.reduced); }],
+  ];
+  if (canFill()) rows.push(['Full screen', 'Uses the whole display', !!document.fullscreenElement, () => { (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}); }]);
+  header(y, 'Settings');
+  rows.forEach(([name, about, on, flip], i) => {
+    const t = y + 52 + i * 68, x = vw - 96, s = button(24, t, vw - 24, t + 60, () => { flip(); Sound.play('tap'); });
+    box(24, t, vw - 24, t + 60, s === 2 ? '#10201f' : '#080e10', s ? '#5b8a80' : EDGE);
+    text(name, 42, t + 26, 17, INK, true); text(about, 42, t + 45, 13, MUTED);
+    box(x, t + 17, x + 50, t + 43, on ? '#0c2e1d' : GROUND, on ? GREEN : '#5b726d', 1, 13);
+    circle(on ? x + 37 : x + 13, t + 30, 8, on ? GREEN : FAINT);
+  });
+  para('Keys: 1 to 9 and 0 pick a tower, U upgrades, Space sends a wave, F changes speed, Escape goes back or pauses', 24, y + 52 + rows.length * 68 + 22, vw - 48, 13);
+}
+
+// ---- the game itself
+
+function play() {
+  const g = ui.game, over = g.result !== 'PLAYING';
+  stats(g); field(g);
+  c.fillStyle = PANEL; c.fillRect(panel.x, panel.y, vw, vh);
+  if (tall) strokes('#29403c', .8, 0, panel.y, vw, panel.y); else strokes('#29403c', .8, panel.x, 0, panel.x, vh);
+  c.save(); c.translate(panel.left, panel.y); c.scale(panel.s, panel.s);
+  at = { x: panel.left, y: panel.y, s: panel.s };
+  if (ui.chosen) details(g, ui.chosen); else shop(g);
+  c.restore();
+  at = { x: 0, y: 0, s: 1 };
+  if (!ui.paused && !(over && ui.ended > .7)) return;
+  hits = [];
+  c.fillStyle = alpha(GROUND, .8); c.fillRect(0, 0, vw, vh);
+  const s = tall ? 1.7 : 1; // the upright game is laid out small, so bring its menus up to size
+  c.save(); c.translate(vw / 2, vh / 2); c.scale(s, s); at = { x: vw / 2, y: vh / 2, s };
+  if (over) result(g); else pauseMenu(g);
+  c.restore();
+}
+
+function stats(g) {
+  const y = by - 22, r = bx + COLS * CELL;
+  let x = bx;
+  const stat = (l, v, k = INK) => { x += text(l, x, y, 12, FAINT) + 6; x += text(v, x, y, 18, k, true) + 18; };
+  stat('Wave', `${g.wave}/${LAST_WAVE}`); stat('Lives', g.lives, g.lives < 8 ? RED : INK);
+  const cash = x;
+  stat('Cash', '$' + g.cash, GOLD); stat('Interest', g.interest + '%'); stat('Cores', g.cores, GOLD);
+  if (toastT > 0) { box(cash - 6, y + 5, cash + 112, y + 25, PANEL, alpha(GOLD, .5)); text(toast, cash + 53, y + 19, 13, GOLD, true, 'center'); }
+  iconButton(r - 94, y - 25, ui.speed > 1, faster, (m, n, k) => text(ui.speed + '×', m, n + 5.5, 16, k, true, 'center'));
+  iconButton(r - 44, y - 25, false, () => { ui.paused = true; ui.sure = false; save(); }, (m, n, k) => strokes(k, 1.3, m - 4, n - 6, m - 4, n + 6, m + 4, n - 6, m + 4, n + 6));
+}
+const faster = () => { ui.speed = ui.speed % 3 + 1; store.set('speed', ui.speed); Sound.play('tap'); };
+
+function field(g) {
+  const w = COLS * CELL, h = ROWS * CELL, b = ui.building, sel = ui.chosen;
+  c.save();
+  c.translate(bx, by);
+  if (shake > 0 && !ui.reduced) c.translate((rand() - .5) * 6 * shake, (rand() - .5) * 6 * shake);
+  c.drawImage(sprites.board(g.level), 0, 0, w, h);
+  if (b) { // show where it can go
+    c.fillStyle = alpha(HUE[b.hue], .1);
+    for (let x = 0; x < COLS; x++) for (let y = 0; y < ROWS; y++) if (g.canPlace(x, y)) c.fillRect(x * CELL + 1.5, y * CELL + 1.5, CELL - 3, CELL - 3);
+  }
+  const gx = ghost && (ghost[0] + .5) * CELL, gy = ghost && (ghost[1] + .5) * CELL;
+  c.save(); c.beginPath(); c.rect(-4, -4, w + 8, h + 8); c.clip(); c.setLineDash([5, 4]);
+  const reach = (k, x, y, r) => circle(x, y, r, alpha(HUE[k.hue], .07), HUE[k.hue]);
+  const near = (x, y) => box(x - CELL * 1.5, y - CELL * 1.5, x + CELL * 1.5, y + CELL * 1.5, alpha(GOLD, .07), GOLD, .9, 0);
+  if (sel) sel.kind.booster ? near(sel.x, sel.y) : reach(sel.kind, sel.x, sel.y, sel.range);
+  if (b && ghost) b.booster ? near(gx, gy) : reach(b, gx, gy, b.range);
+  c.restore();
+  for (const t of g.towers) {
+    sprite(sprites.base(t.kind.hue, t.kind.booster ? 0 : t.level), t.x, t.y);
+    sprite(sprites.tower(t.kind), t.x, t.y, 1, t.kind.booster || t.kind === KINDS.CHAIN ? 0 : t.kind === KINDS.WELL || t.kind === KINDS.STASIS ? clock * .7 : t.angle);
+  }
+  if (sel) for (const [i, j] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) strokes(WHITE, 1, sel.x + i * 19, sel.y + j * 10, sel.x + i * 19, sel.y + j * 19, sel.x + i * 19, sel.y + j * 19, sel.x + i * 10, sel.y + j * 19);
+  if (b && ghost) { sprite(sprites.base(b.hue, 0), gx, gy); sprite(sprites.tower(b), gx, gy, 1, b.booster || b === KINDS.CHAIN ? 0 : -Q); box(gx - 16, gy - 16, gx + 16, gy + 16, null, WHITE, 1, 0); }
+
+  c.save(); c.beginPath(); c.rect(0, 0, w, h + 8); c.clip(); // enemies come in from beyond the edge
+  for (const e of g.enemies) foe(e);
+  c.restore();
+  for (const t of g.towers) if (t.shotT > 0) shots(t);
+  for (const s of g.shells) {
+    if (s.kind === KINDS.MORTAR) {
+      const k = Math.min(1, s.age / s.flight), up = Math.sin(k * Math.PI), y = s.y - up * 26;
+      circle(s.tx, s.ty, s.kind.splash * (1 - k * .6), null, alpha(RED, .5), .7);
+      glow('R', s.x, y, 12, .8); circle(s.x, y, 1.6 + up * 1.4, WHITE);
+    } else { glow('R', s.x, s.y, 9, .5); shell(s.x, s.y, s.angle, s.kind === KINDS.SWARM ? .75 : 1); }
+  }
+  for (const r of rings) { const k = r.age / r.life; circle(r.x, r.y, r.from + (r.to - r.from) * (1 - (1 - k) ** 2), null, alpha(r.color, 1 - k), 1.1); }
+  for (const s of sparks) { const v = Math.max(1, Math.hypot(s.vx, s.vy)), k = 1 - s.age / s.life; strokes(alpha(s.color, k), .85, s.x, s.y, s.x - s.vx / v * s.len * k, s.y - s.vy / v * s.len * k); }
+  const o = g.boss;
+  if (o) {
+    const k = Math.max(0, o.hp / o.maxHp), l = w / 2 - 124;
+    box(l - 8, -1, w / 2 + 132, 24, alpha(GROUND, .82));
+    text('Octarch', l, 12, 13, HUE.V, true); text(Math.ceil(k * 100) + '%', w / 2 + 124, 12, 13, INK, true, 'right');
+    strokes('#3a2447', 2, l, 19, w / 2 + 124, 19); strokes(HUE.V, 2, l, 19, l + 248 * k, 19);
+  }
+  c.restore();
+}
+function shell(x, y, turn, s) {
+  c.save(); c.translate(x, y); c.rotate(turn); c.scale(s, s);
+  strokes(RED, .8 / s, -5, -1.8, 2, -1.8, 2, -1.8, 6, 0, 6, 0, 2, 1.8, 2, 1.8, -5, 1.8, -5, 1.8, -5, -1.8, -3, -1.8, -6, -3.6, -3, 1.8, -6, 3.6);
+  strokes(WHITE, 1.1 / s, -6, 0, -10, 0); strokes(GOLD, .8 / s, -11, 0, -15, 0, -17, 0, -20, 0, -22, 0, -24, 0);
+  c.restore();
+}
+function foe(e) {
+  if (e.boss) return geodesic(c, e.x, e.y, 26, clock, sprites);
+  const r = e.radius, k = e.foe === FOES.FAST ? 1.8 : 1;
+  if (e.freezeT <= 0) {
+    c.save(); c.translate(e.x, e.y); c.rotate(e.heading);
+    strokes(alpha(HUE[e.hue], .5), .7, -r - 3, -r * .36, -r - 3 - 6 * k, -r * .36, -r - 3, r * .36, -r - 3 - 6 * k, r * .36, -r - 4, 0, -r - 4 - 11 * k, 0);
+    c.restore();
+  }
+  sprite(sprites.foe(e.foe, e.hue, r), e.x, e.y, 1, e.heading);
+  if (e.freezeT > 0) { c.strokeStyle = '#d5f2ff'; c.lineWidth = 1.2; c.beginPath(); for (const [x, y] of ring(6, r + 4, 0)) c.lineTo(e.x + x, e.y + y); c.closePath(); c.stroke(); }
+  else if (e.slowT > 0) { c.strokeStyle = alpha(HUE.B, .8); c.lineWidth = .8; for (let i = 0; i < 3; i++) { const a = clock * 2 + i * TAU / 3; c.beginPath(); c.arc(e.x, e.y, r + 3, a, a + 1); c.stroke(); } }
+  if (e.hp < e.maxHp) { const y = e.y - r - 5; strokes('#33443f', 1.2, e.x - 8, y, e.x + 8, y); strokes(INK, 1.2, e.x - 8, y, e.x - 8 + 16 * Math.max(0, e.hp / e.maxHp), y); }
+}
+function shots(t) {
+  const k = t.kind, color = HUE[k.hue], cos = Math.cos(t.angle), sin = Math.sin(t.angle), nx = t.x + 12.5 * cos, ny = t.y + 12.5 * sin;
+  if (k === KINDS.LANCE) {
+    const e = t.hits[0];
+    if (!e) return;
+    beam(nx, ny, e.x, e.y, color, .7 + t.heat * 1.7 + rand(.3));
+    glow('G', e.x, e.y, 14 + t.heat * 18, .9); glow('G', nx, ny, 9, .7);
+    if (rand() < t.heat * .5 && !ui.paused) burst(e.x, e.y, color, 1, 110);
+  } else if (k === KINDS.ROTOR) {
+    for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const a = t.angle + j * TAU / 3 - i * .12; c.strokeStyle = alpha(color, 1 - i * .3); c.lineWidth = 1; c.beginPath(); c.arc(t.x, t.y, t.range - i * 4, a, a + 1.08 - i * .21); c.stroke(); }
+  } else if (k.hue === 'B') {
+    let x = t.x, y = t.y;
+    for (const e of t.hits) { bolt(x, y, e.x, e.y, color, 5); glow('B', e.x, e.y, 13, .7); x = e.x; y = e.y; }
+  } else t.hits.forEach((e, i) => {
+    const o = k === KINDS.TWIN ? (i ? 3.7 : -3.7) : 0;
+    beam(nx - o * sin, ny + o * cos, e.x, e.y, color, k === KINDS.SPLITTER ? .75 : .9);
+    glow(k.hue, e.x, e.y, 13, .8);
+  });
+}
+
+// ---- side panel, drawn in its own units: 212 wide, panel.h high
+
+function shop(g) {
+  const x = 10, r = 202, b = ui.building, next = g.wave + 1, last = g.wave >= LAST_WAVE;
+  const item = (k, l, t, w, label) => {
+    const ok = g.canAfford(k), on = b === k, s = button(l, t, l + w, t + 54, () => pickKind(k), true, k);
+    box(l, t, l + w, t + 54, on ? '#1b2b2c' : s ? '#0d1719' : GROUND, on ? WHITE : alpha(HUE[k.hue], s ? .8 : .35));
+    c.globalAlpha = ok ? 1 : .37; sprite(sprites.icon(k), l + w / 2, t + 19); c.globalAlpha = 1;
+    text(label, l + w / 2, t + 48, 12, ok ? INK : OFF, false, 'center');
+  };
+  SHOP.forEach((k, i) => item(k, x + (i % 4) * 49, 8 + Math.floor(i / 4) * 58, 45, '$' + k.cost));
+  const bw = 184 / 3, l = x + 2 * bw + 8, ok = g.cores > 0;
+  item(KINDS.AMP, x, 182, bw, '+Damage'); item(KINDS.SCOPE, x + bw + 4, 182, bw, '+Range');
+  const s = button(l, 182, r, 236, () => { if (g.buyInterest()) { Sound.play('place'); say(`Interest now ${g.interest}%`); } }, ok);
+  box(l, 182, r, 236, s === 2 ? '#1b2b2c' : GROUND, alpha(GOLD, s ? .8 : .35));
+  text('+1%', l + bw / 2, 208, 17, alpha(GOLD, ok ? 1 : .4), true, 'center'); text('Interest', l + bw / 2, 230, 12, ok ? INK : OFF, false, 'center');
+
+  if (b) {
+    text(b.label, x, 260, 15, HUE[b.hue], true); text(b.booster ? '1 core' : '$' + b.cost, r, 260, 15, GOLD, true, 'right');
+    const y = para(b.about, x, 278, 192, 12);
+    if (!g.canAfford(b)) text(b.booster ? 'Beat a boss to earn a core' : `You need $${b.cost - g.cash} more`, x, y + 2, 12, RED);
+    else if (!b.booster) { const n = text('Double damage to', x, y + 2, 12, MUTED); sprite(sprites.glyph(b.hue), x + n + 15, y - 2, .85); }
+  } else if (!g.towers.length) {
+    text('Build your first tower', x, 260, 15, INK, true);
+    para('Pick a tower above, then a place on the grid. You can also drag it there.', x, 278, 192, 12);
+  } else if (!last) {
+    const w = Waves.of(g.level, next), boss = w.foe === FOES.BOSS;
+    let gx = x + 12;
+    text(`Next: wave ${next}`, x, 260, 15, INK, true);
+    for (const h of w.hues) { sprite(sprites.glyph(h), gx, 283); gx += 28; }
+    text(boss ? 'Boss and escorts' : `${w.count} ${w.foe.label.toLowerCase()}`, gx - 6, 287, 14);
+    text(boss ? 'Beat it for 1 core' : 'Matching towers hit twice as hard', x, 312, 12, boss ? GOLD : MUTED);
+  } else { text('Final wave', x, 260, 15, GOLD, true); para('Survive this and the map is yours.', x, 278, 192, 12); }
+  const h = panel.h;
+  primary(x, h - 58, r, h - 8, last ? 'Last wave' : g.wave ? `Send wave ${next}` : 'Start wave 1', () => send(g), g.fighting && !last ? `+$${Waves.earlyBonus(next)}` : '', !last, next > 9 ? 16 : 17);
+}
+function pickKind(k) { ui.building = ui.building === k ? null : k; ui.chosen = null; ghost = null; Sound.play('tap'); }
+function upgrade(g, t) { if (g.upgrade(t)) { const k = HUE[t.kind.hue]; Sound.play('place'); ripple(t.x, t.y, 6, 30, .4, k); burst(t.x, t.y, k, 14, 80); } }
+
+function details(g, t) {
+  const k = t.kind, color = HUE[k.hue], x = 10, r = 202, h = panel.h, top = t.level >= MAX_LEVEL, n = t.level + 1;
+  const close = () => { ui.chosen = null; Sound.play('tap'); }, sell = () => { g.sell(t); ui.chosen = null; Sound.play('place'); };
+  sprite(sprites.icon(k), x + 24, 32, 1.45);
+  text(k.label, x + 56, 29, 18, color, true);
+  if (k.booster) {
+    text('Booster', x + 56, 47, 13, MUTED); para(k.about, x, 84, 192, 13);
+    plain(x, h - 108, r, h - 64, 'Back to build', close, 14, true); plain(x, h - 56, r, h - 12, 'Remove, get core back', sell, 14, true);
+    return;
+  }
+  text(`Level ${t.level} of ${MAX_LEVEL}`, x + 56, 47, 13, MUTED);
+  for (let i = 0; i < 10; i++) { c.fillStyle = i < t.level ? color : i === t.level ? alpha(color, .4) : '#1a2726'; c.fillRect(x + i * 19.5, 63, 16.5, 4); }
+  const num = v => v < 100 && v % 1 > .05 ? v.toFixed(1) : String(Math.trunc(v));
+  const row = (y, l, a, b) => { text(l, x, y, 13, FAINT); const w = top || a === b ? 0 : text('→ ' + b, r, y, 13, GREEN, true, 'right') + 5; text(a, r - w, y, 13, INK, false, 'right'); };
+  row(87, k === KINDS.LANCE || k === KINDS.ROTOR ? 'Damage/s' : 'Damage', num(t.damage), num(t.damageAt(n)));
+  row(106, 'Range', num(t.range), num(t.rangeAt(n)));
+  if (k === KINDS.LANCE) row(125, 'Heat-up', t.heatTimeAt(t.level).toFixed(1) + 's', t.heatTimeAt(n).toFixed(1) + 's'); else if (k !== KINDS.ROTOR) row(125, 'Shots/s', num(k.rate), num(k.rate));
+  strokes('#29403c', .8, x, 136, r, 136);
+  const a = Math.round((t.dmgMul - 1) * 100), s = Math.round((t.rangeMul - 1) * 100), boosts = [a && `+${a}% damage`, s && `+${s}% range`].filter(Boolean).join(', ');
+  text(boosts || k.about, x, 154, 12, boosts ? GOLD : MUTED);
+  text('Target first', x, 176, 12, FAINT);
+  Object.keys(AIMS).forEach((m, i) => plain(x + i * 49, 183, x + i * 49 + 45, 223, AIMS[m], () => { t.aim = m; t.hits = []; Sound.play('tap'); }, 12, true, t.aim === m));
+  plain(x, 233, r, 273, 'Back to build', close, 14, true);
+  primary(x, h - 118, r, h - 68, top ? 'Top level' : 'Upgrade', () => upgrade(g, t), top ? '' : '$' + t.upgradeCost, !top && g.cash >= t.upgradeCost);
+  plain(x, h - 56, r, h - 12, t.fresh ? `Undo, get $${t.sellValue} back` : `Sell for $${t.sellValue}`, sell, 14, true);
+}
+
+// ---- overlays, drawn around the middle of the screen
+
+function pauseMenu(g) {
+  text('Paused', 0, -124, 28, INK, true, 'center');
+  text(`${g.level.label}, wave ${g.wave} of ${LAST_WAVE}`, 0, -100, 14, MUTED, false, 'center');
+  primary(-130, -82, 130, -30, 'Resume', () => { ui.paused = false; lastT = 0; });
+  plain(-130, -18, 130, 28, 'Settings', () => openSettings('game'), 16);
+  plain(-130, 38, 130, 84, ui.sure ? 'Click again to start over' : 'Restart map', () => { if (ui.sure) start(new Game(g.level)); else ui.sure = true; }, 16);
+  plain(-130, 94, 130, 140, 'Save and quit', () => { save(); show('title'); }, 16);
+}
+function result(g) {
+  const won = g.result === 'WON';
+  text(won ? `${g.level.label} held` : 'Overrun', 0, -100, 32, won ? GREEN : RED, true, 'center');
+  if (won) for (let i = 0; i < 3; i++) star((i - 1) * 44, -64, 17, i < g.stars);
+  text(won ? `All ${LAST_WAVE} waves, ${g.lives} lives left` : `You reached wave ${g.wave} of ${LAST_WAVE}`, 0, won ? -18 : -64, 16, INK, false, 'center');
+  if (!won) text("Match tower colours to the next wave's shapes", 0, -40, 13, MUTED, false, 'center');
+  else if (g.stars < 3) text(`Finish with ${g.stars === 1 ? 10 : 18} lives for another star`, 0, 4, 13, MUTED, false, 'center');
+  primary(-130, 22, 130, 74, 'Play again', () => start(new Game(g.level)));
+  plain(-130, 86, 130, 132, 'Choose a map', () => show('maps'), 16);
+}
+
+// ---- mouse, touch and keyboard
+
+const point = e => { const r = view.getBoundingClientRect(); return { x: (e.clientX - r.left) / u, y: (e.clientY - r.top) / u }; };
+const live = () => ui.screen === 'game' && !ui.paused && ui.game.result === 'PLAYING';
+const onPanel = q => tall ? q.y >= panel.y : q.x >= panel.x;
+/** Snaps to the nearest free cell close to the pointer. */
+function aim(q) {
+  const x = q.x - bx, y = q.y - by - lift, cx = Math.floor(x / CELL), cy = Math.floor(y / CELL);
+  ghost = null;
+  if (onPanel(q)) return;
+  let best = CELL;
+  for (let i = cx - 1; i <= cx + 1; i++) for (let j = cy - 1; j <= cy + 1; j++) if (ui.game.canPlace(i, j)) { const d = Math.hypot((i + .5) * CELL - x, (j + .5) * CELL - y); if (d < best) { best = d; ghost = [i, j]; } }
+}
+function drop(q) {
+  const g = ui.game, k = ui.building;
+  // touching a tower while holding another means "show me that one"
+  const there = !lift && g.towerAt(Math.floor((q.x - bx) / CELL), Math.floor((q.y - by) / CELL));
+  if (there) { ui.building = null; ui.chosen = there; Sound.play('tap'); return; }
+  if (!ghost || !k) return;
+  const t = g.place(k, ...ghost);
+  if (!t) { Sound.play('leak'); return; }
+  Sound.play('place'); ripple(t.x, t.y, 5, 26, .35, HUE[k.hue]);
+  if (!g.canAfford(k)) ui.building = null;
+}
+function pick(q) {
+  let best = 24; ui.chosen = null;
+  for (const t of ui.game.towers) { const d = Math.hypot(t.x - q.x + bx, t.y - q.y + by); if (d < best) { best = d; ui.chosen = t; } }
+  if (ui.chosen) Sound.play('tap');
+}
+let finger = null;
+view.addEventListener('pointerdown', e => {
+  if (e.button || finger !== null) return;
+  finger = e.pointerId;
+  try { view.setPointerCapture(e.pointerId); } catch { /* the pointer is already gone */ }
+  Sound.unlock(); view.focus({ preventScroll: true });
+  const q = point(e);
+  mouse = e.pointerType === 'mouse' ? q : null;
+  render();
+  pressed = hits.findLast ? hits.findLast(h => inside(h, q)) : [...hits].reverse().find(h => inside(h, q));
+  if (!pressed && live()) { lift = 0; aiming = !!ui.building; if (aiming) aim(q); }
+  redraw();
+});
+view.addEventListener('pointermove', e => {
+  const q = point(e);
+  if (e.pointerType === 'mouse') mouse = q;
+  if (finger === null) { // a mouse passing over
+    if (live() && ui.building) { lift = 0; aim(q); }
+    return redraw();
+  }
+  if (e.pointerId !== finger) return;
+  if (pressed?.drag && live() && !onPanel(q)) { // pulled out of the shop: a finger would cover it, so hold it above
+    ui.building = pressed.drag; ui.chosen = pressed = null; aiming = true; lift = e.pointerType === 'mouse' ? 0 : 40;
+  }
+  if (aiming) aim(q);
+  redraw();
+});
+view.addEventListener('pointerup', e => {
+  if (e.pointerId !== finger) return;
+  finger = null;
+  Sound.unlock(); // phones count a tap only when the finger lifts
+  const q = point(e), h = pressed;
+  pressed = null;
+  if (h) { if (inside(h, q)) h.act(); } else if (aiming) drop(q); else if (live() && !onPanel(q)) pick(q);
+  aiming = false; ghost = null;
+  if (mouse && live() && ui.building) aim(q);
+  redraw();
+});
+view.addEventListener('pointercancel', () => { finger = pressed = ghost = null; aiming = false; redraw(); });
+view.addEventListener('pointerleave', () => { mouse = null; if (finger === null) ghost = null; redraw(); });
+view.addEventListener('contextmenu', e => { e.preventDefault(); if (live()) { ui.building = ui.chosen = ghost = null; redraw(); } });
+window.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const g = ui.game, k = e.key.toLowerCase();
+  Sound.unlock();
+  if (k === 'escape') { if (!back()) return; }
+  else if (k === 'enter' && !live()) { render(); hits[ui.screen === 'title' || ui.screen === 'game' ? 0 : 1]?.act(); }
+  else if (!live()) return;
+  else if (k === ' ') { if (!e.repeat) send(g); }
+  else if (k === 'f') faster();
+  else if (k === 'u' && ui.chosen) upgrade(g, ui.chosen);
+  else if (/^\d$/.test(k)) { pickKind(SHOP[(+k + 9) % 10]); if (ui.building && mouse) aim(mouse); }
+  else return;
+  e.preventDefault(); redraw();
+});
+document.addEventListener('visibilitychange', () => { if (document.hidden) { if (live()) ui.paused = true; save(); } lastT = 0; redraw(); });
+window.addEventListener('pagehide', save);
+document.addEventListener('fullscreenchange', redraw);
+
+// ---- start
+
+function boot(kept) {
+  if (kept?.save && !ui.saved) ui.saved = kept.save; // the game in progress, when the page itself is updated
+  new ResizeObserver(layout).observe(view);
+  layout();
+  document.fonts?.load('600 20px Oxanium').then(() => document.fonts.load('400 20px Oxanium')).then(layout, () => {});
+}
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => { save(); return { save: ui.saved }; });
+if (hot?.ready) hot.ready(boot); else boot(hot?.data);
+
+</script>
+</body>
+</html>
